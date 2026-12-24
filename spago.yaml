@@ -1,0 +1,42 @@
+package:
+  name: js-promise-aff
+  dependencies:
+    - aff
+    - console
+    - effect
+    - foreign
+    - js-promise
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - exceptions
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    aff:
+      git: "https://github.com/0x000000000000000000001/pypurs-aff.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foreign:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign.git"
+      ref: "main"
+    js-promise:
+      git: "https://github.com/0x000000000000000000001/pypurs-js-promise.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
